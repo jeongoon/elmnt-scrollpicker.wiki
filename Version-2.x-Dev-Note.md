@@ -12,7 +12,7 @@ the benefit of natural mouse scrolling is that swiping no mobile is also working
 
 ## Support Horizontal / Vertical Scrolling
 
-Sometimes horizontal scrolling(or swiping) picker is useful and this module will provide
+Sometimes horizontal scrolling(or swiping) picker is useful and this module provides
 basic functionality by changing the `pickerDirection` field when you initialise the state record.
 
 ## Support for different sizes of option element with Limitation
